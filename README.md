@@ -9,7 +9,7 @@
    
 <p align="center">${\textsf{\color{#9BB6FA}   ɪ ʟᴏᴠᴇ ʙᴀʟᴅᴜʀs ɢᴀᴛᴇ 𝟹 }}$
 <p align="center">${\textsf{\color{#8591FB}  ʙɪɢᴇɴᴅᴇʀ, ᴀsᴋ ᴘʀᴏɴᴏᴜɴs }}$
-<p align="center">${\textsf{\color{#7070FC}  ʙᴀsɪᴄ ᴅɴɪ, ʜʜ/ʜʙ ᴅɴɪ. 𝟷𝟾+ ʜᴠʏ ᴅɴɪ. ᴄʜᴇᴄᴋ sᴛʀᴀᴡᴘᴀɢᴇ ғᴏʀ ʀᴇsᴛ ᴏғ ᴅɴɪs }}$
+<p align="center">${\textsf{\color{#7070FC}  ʙᴀsɪᴄ ᴅɴɪ, ʜʜ/ʜʙ ᴅɴɪ. 𝟷𝟾+ ʜᴠʏ ᴅɴɪ. ᴄʜᴇᴄᴋ sᴘ 𝟺 ʀᴇsᴛ ᴏғ ᴅɴɪs }}$
    <p align="center">${\textsf{\color{#4242B4} ᴄʜᴇᴄᴋ sᴛʀᴀᴡᴘᴀɢᴇ / ᴘʀᴏɴᴏᴜɴs ᴘᴀɢᴇ / sɪɢɴ ᴍʏ ᴀᴛᴀʙᴏᴏᴋ ! }}$
 
 </p>
