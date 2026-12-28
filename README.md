@@ -13,4 +13,5 @@
    <p align="center">${\textsf{\color{#4242B4} 𝗍𝗁ꪱᜒડ ꪱᜒડ ɑ ოɑʝ𝗈𝗋 ⍵𝗈𝗋ƙ ꪱᜒ𐓣 ρ𝗋𝗈𝗀𝗋౿ડડ ! }}$
 
 </p>
-<img width="400" height="300" alt="image" src="https://media1.tenor.com/m/VVzi9OKHS0UAAAAC/bobette-dandys-world.gif<img width="498”
+<img width="400" height="300" alt="image" src="https://media1.tenor.com/m/Vziv7xx63F4AAAAd/gale-gale-dekarios.gif<img width="498”
+
