@@ -13,9 +13,8 @@
    <p align="center">${\textsf{\color{#4242B4} 𝗍𝗁ꪱᜒડ ꪱᜒડ ɑ ოɑʝ𝗈𝗋 ⍵𝗈𝗋ƙ ꪱᜒ𐓣 ρ𝗋𝗈𝗀𝗋౿ડડ ! }}$
 
 </p>
-<img width="400" height="300" alt="image" src="https://media1.tenor.com/m/VVzi9OKHS0UAAAAC/bobette-dandys-world.gif”
-
-<!--
+<img width="400" height="300" alt="image" src="https://media.tenor.com/i7AUs-H4BgQAAAAM/bobette-dandys-world.giff”
+   
 **edmunson/edmunson** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
