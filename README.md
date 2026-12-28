@@ -1,4 +1,4 @@
-<img width="750" height="415" alt="image" alt="image" width="1500" height="950" alt="image" src="https://i.pinimg.com/736x/43/42/6b/43426bfaacbff1545aa47020f7acec1d.jpg" />
+<img width="900" height="500" alt="image" alt="image" width="1500" height="950" alt="image" src="https://i.pinimg.com/736x/43/42/6b/43426bfaacbff1545aa47020f7acec1d.jpg" />
 
 
 <p align="center">${\textsf{\color{#e60000}   " ꪱᜒ ρ𝗋𝗈ოꪱᜒડ౿ 𝗍𝗈 ოɑƙ౿ 𝗍𝗁౿ ρ౿𝗋𝖿౿ɕ𝗍 ɕ𝗁𝗋ꪱᜒડ𝗍ოɑડ . "  }}$
