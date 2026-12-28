@@ -1,4 +1,4 @@
-<img width="1100" height="620" alt="image" alt="image" width="1500" height="950" alt="image" src="https://static.wikia.nocookie.net/1f70a39c-d416-4f16-834a-2f4c3e0c9490" />
+<img width="1100" height="620" alt="image" alt="image" width="1500" height="950" alt="image" src="https://i.ytimg.com/vi/ow6j23RQKyk/maxresdefault.jpg?v=67854705" />
 
 
 <p align="center">${\textsf{\color{#e60000}   " ꪱᜒ ρ𝗋𝗈ოꪱᜒડ౿ 𝗍𝗈 ოɑƙ౿ 𝗍𝗁౿ ρ౿𝗋𝖿౿ɕ𝗍 ɕ𝗁𝗋ꪱᜒડ𝗍ოɑડ . "  }}$
