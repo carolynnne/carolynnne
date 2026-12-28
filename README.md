@@ -1,4 +1,4 @@
-<img width="775" height="415" alt="image" alt="image" width="1800" height="1080" alt="image" src="https://i.pinimg.com/736x/43/42/6b/43426bfaacbff1545aa47020f7acec1d.jpg" />
+<img width="775" height="415" alt="image" alt="image" width="1800" height="1000" alt="image" src="https://i.pinimg.com/736x/43/42/6b/43426bfaacbff1545aa47020f7acec1d.jpg" />
 
 
 <p align="center">${\textsf{\color{#C9E1FF}   “ ᴡɪᴛʜ ʏᴏᴜ, ɪ ғᴏʀɢᴇᴛ ᴍʏ ɢᴏᴅᴅᴇss. ɪ ʟᴏᴠᴇ ʏᴏᴜ. “  }}$
