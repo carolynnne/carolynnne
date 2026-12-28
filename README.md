@@ -10,7 +10,9 @@
 <p align="center">${\textsf{\color{#9BB6FA}  ᑯ⍵, ᑲ𝖿ᑯꪱᜒ, ᑲ𝗀3 }}$
 <p align="center">${\textsf{\color{#8591FB}  ᑲꪱᜒ𝗀౿𐓣ᑯ౿𝗋 }}$
 <p align="center">${\textsf{\color{#7070FC}  ᑲα𝗌𝗂𝖼 ᑯ𐓣𝗂 + ɦɦ/ɦᑲ, α𝗌𝗄 𝖿ⱺ𝗋 ⱺ𝗍ɦ𝖾𝗋𝗌 }}$
-   <p align="center">${\textsf{\color{#4242B4} 𝗍𝗁ꪱᜒડ ꪱᜒડ ɑ ოɑʝ𝗈𝗋 ⍵𝗈𝗋ƙ ꪱᜒ𐓣 ρ𝗋𝗈𝗀𝗋౿ડડ ! }}$
+<p align="center">${\textsf{\color{#4242B4} 𝗍𝗁ꪱᜒડ ꪱᜒડ ɑ ოɑʝ𝗈𝗋 ⍵𝗈𝗋ƙ ꪱᜒ𐓣 ρ𝗋𝗈𝗀𝗋౿ડડ ! }}$
+      
+***
 
 </p>
 <img width="400" height="300" alt="image" src="https://media1.tenor.com/m/Vziv7xx63F4AAAAd/gale-gale-dekarios.gif<img width="498”
