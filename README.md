@@ -1,9 +1,9 @@
 <img width="1100" height="620" alt="image" alt="image" width="1500" height="950" alt="image" src="https://static.wikia.nocookie.net/battlefordreamisland/images/7/7f/ThreeInPain.png/revision/latest/scale-to-width-down/1000?cb=20251017172615" />
 
 
-<p align="center">${\textsf{\color{#e60000}   " ꪱᜒ ρ𝗋𝗈ოꪱᜒડ౿ 𝗍𝗈 ოɑƙ౿ 𝗍𝗁౿ ρ౿𝗋𝖿౿ɕ𝗍 ɕ𝗁𝗋ꪱᜒડ𝗍ოɑડ . "  }}$
+<p align="center">${\textsf{\color{#e60000}   " ꪱᜒ 𝗀𝗈𝗍𝗍ɑ 𝗀౿𝗍 𝗈υ𝗍 𝗈𝖿 𝗁౿𝗋౿. ꪱᜒო 𝗀𝗈ꪱᜒ𐓣𝗀 𝗁𝗈ო౿. "  }}$
    
-<p align="center">${\textsf{\color{#cc0000}  ᑲ𝗈ᑲ౿𝗍𝗍౿ / ρꪱᜒ𐓣 , ,  ☆ }}$
+<p align="center">${\textsf{\color{#cc0000}  𝗍𝗁𝗋౿౿ , ,  ☆ }}$
    
 ***
    
