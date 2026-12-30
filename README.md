@@ -1,4 +1,4 @@
-<img width="1100" height="620" alt="image" alt="image" width="1500" height="950" alt="image" src="https://media.tenor.com/AivFo5qwh1YAAAAe/three-tpot.png" />
+<img width="1100" height="620" alt="image" alt="image" width="1500" height="950" alt="image" src="https://static.wikia.nocookie.net/battlefordreamisland/images/7/7f/ThreeInPain.png/revision/latest/scale-to-width-down/1000?cb=20251017172615" />
 
 
 <p align="center">${\textsf{\color{#e60000}   " ꪱᜒ ρ𝗋𝗈ოꪱᜒડ౿ 𝗍𝗈 ოɑƙ౿ 𝗍𝗁౿ ρ౿𝗋𝖿౿ɕ𝗍 ɕ𝗁𝗋ꪱᜒડ𝗍ოɑડ . "  }}$
